@@ -1,9 +1,10 @@
-name: Update EPG
+name: Auto Update EPG
 
 on:
   schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+    - cron: "30 0 * * *"   # Prathi roju udayam 6:00 AM IST ki auto-run
+    - cron: "30 12 * * *"  # Prathi roju sayantram 6:00 PM IST ki auto-run
+  workflow_dispatch:        # Manual ga kuda Run workflow click cheyadaniki
 
 permissions:
   contents: write
@@ -15,21 +16,21 @@ jobs:
       - name: Checkout repo
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
+      - name: Install requests
         run: pip install requests
 
-      - name: Fetch EPG
+      - name: Run fetch_epg.py
         run: python fetch_epg.py
 
       - name: Commit and push epg.json
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add epg.json
-          git diff --staged --quiet || (git commit -m "Update EPG" && git push)
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto update EPG" && git push)
           
