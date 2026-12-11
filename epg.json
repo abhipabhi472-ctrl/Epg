@@ -1,6 +1,5154 @@
 {
-  "144": {
-    "error": 450,
-    "message": ""
+  "1163": {
+    "name": "Star Maa HD",
+    "epg": [
+      {
+        "title": "JioBLAST Test",
+        "start": 1796927400000,
+        "end": 1796931000000,
+        "startTime": "00:00:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796931000000,
+        "end": 1796934600000,
+        "startTime": "01:00:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796934600000,
+        "end": 1796938200000,
+        "startTime": "02:00:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796938200000,
+        "end": 1796941800000,
+        "startTime": "03:00:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796941800000,
+        "end": 1796945400000,
+        "startTime": "04:00:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796945400000,
+        "end": 1796949000000,
+        "startTime": "05:00:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796949000000,
+        "end": 1796952600000,
+        "startTime": "06:00:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796952600000,
+        "end": 1796956200000,
+        "startTime": "07:00:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796956200000,
+        "end": 1796959800000,
+        "startTime": "08:00:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796959800000,
+        "end": 1796963400000,
+        "startTime": "09:00:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796963400000,
+        "end": 1796967000000,
+        "startTime": "10:00:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796967000000,
+        "end": 1796970600000,
+        "startTime": "11:00:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796970600000,
+        "end": 1796974200000,
+        "startTime": "12:00:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796974200000,
+        "end": 1796977800000,
+        "startTime": "13:00:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796977800000,
+        "end": 1796981400000,
+        "startTime": "14:00:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796981400000,
+        "end": 1796985000000,
+        "startTime": "15:00:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796985000000,
+        "end": 1796988600000,
+        "startTime": "16:00:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796988600000,
+        "end": 1796992200000,
+        "startTime": "17:00:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796992200000,
+        "end": 1796995800000,
+        "startTime": "18:00:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1796995800000,
+        "end": 1796999400000,
+        "startTime": "19:00:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1796999400000,
+        "end": 1797003000000,
+        "startTime": "20:00:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1797003000000,
+        "end": 1797006600000,
+        "startTime": "21:00:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      },
+      {
+        "title": "JioBLAST Test",
+        "start": 1797006600000,
+        "end": 1797010200000,
+        "startTime": "22:00:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bb78801ae9b34c0d625b9da5223f6e48.jpg"
+      },
+      {
+        "title": "Jio Game HD",
+        "start": 1797010200000,
+        "end": 1797013799000,
+        "startTime": "23:00:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fdb7864115b47b22dd26b68d88089fca.jpg"
+      }
+    ]
+  },
+  "646": {
+    "name": "Star Maa",
+    "epg": [
+      {
+        "title": "NTV Special",
+        "start": 1796927400000,
+        "end": 1796931000000,
+        "startTime": "00:00:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "NTV Special",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b90578306249ac7fd069427b7627e512.jpg"
+      },
+      {
+        "title": "Archana",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9dfb92d4847a029b89d7ca7a4d010290.jpg"
+      },
+      {
+        "title": "First Edition",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2f8d1c549a6a44e190eb2104d96b7bd8.jpg"
+      },
+      {
+        "title": "Comedy Parody",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a28702a3b4d8eb1e9619c54bd8579944.jpg"
+      },
+      {
+        "title": "News Hour",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a76cd182fa8dcd279f9b57b2330383c3.jpg"
+      },
+      {
+        "title": "News Analysis",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0eb04ac9fe6b387fe273ef6252728e49.jpg"
+      },
+      {
+        "title": "News Analysis",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0eb04ac9fe6b387fe273ef6252728e49.jpg"
+      },
+      {
+        "title": "Box Office",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d94b582567fb8df0742f2721f545c6ae.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Storyboard",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f3ad83c9abb8472ae5271eb8afa3479.jpg"
+      },
+      {
+        "title": "News 360",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/70046f35a08d9921c4c697807a6de6f5.jpg"
+      },
+      {
+        "title": "B-Alert",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d5bb7f29a59963fcd4009e7b6b1ae92e.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Off the Record",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/da0aa6b262bbb5f229ba53eeb2a65f7b.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Focus",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d1dd6f5d0cb0260820d2afcd8dbacf00.jpg"
+      },
+      {
+        "title": "30 X 60",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/821baf8c4f25a00828cc498c67ff87a5.jpg"
+      },
+      {
+        "title": "Hello Doctor",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7dd0f66335fcf1704a5c654666918d93.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Movie Mixture",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2f6a7ceb857be33899a8f0465944bede.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Focus",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d1dd6f5d0cb0260820d2afcd8dbacf00.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Focus",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d1dd6f5d0cb0260820d2afcd8dbacf00.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Regional Edition",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ebfa87e4db98b7574819f6ed06bffff9.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Off the Record",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/da0aa6b262bbb5f229ba53eeb2a65f7b.jpg"
+      },
+      {
+        "title": "Live Show",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ef097212d40d37b62beb7f61632f4d1e.jpg"
+      },
+      {
+        "title": "Real Stories",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b1b14e0a7d0a69547fbe29f7989d2aa1.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "B-Alert",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d5bb7f29a59963fcd4009e7b6b1ae92e.jpg"
+      },
+      {
+        "title": "Prime Time News",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/483853f604a1089f2f7504ea82e2aa7d.jpg"
+      },
+      {
+        "title": "Storyboard",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f3ad83c9abb8472ae5271eb8afa3479.jpg"
+      },
+      {
+        "title": "News 360",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/70046f35a08d9921c4c697807a6de6f5.jpg"
+      },
+      {
+        "title": "Box Office",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d94b582567fb8df0742f2721f545c6ae.jpg"
+      },
+      {
+        "title": "News Online",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/45e1060e3b61c1902328549e5451155d.jpg"
+      },
+      {
+        "title": "Movie Mixture",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2f6a7ceb857be33899a8f0465944bede.jpg"
+      }
+    ]
+  },
+  "647": {
+    "name": "Star Maa Movies",
+    "epg": [
+      {
+        "title": "A to Z",
+        "start": 1796927400000,
+        "end": 1796931000000,
+        "startTime": "00:00:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/228e429cb7f6eef644728964243e311b.jpg"
+      },
+      {
+        "title": "Prime Time",
+        "start": 1796931000000,
+        "end": 1796936400000,
+        "startTime": "01:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/372d4fd576640d224ea90e50f98027a7.jpg"
+      },
+      {
+        "title": "Special Programe",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/86f56a5f0e02a7785441b1b2c8956838.jpg"
+      },
+      {
+        "title": "Special Bulletin",
+        "start": 1796938200000,
+        "end": 1796941800000,
+        "startTime": "03:00:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/56a7f3e69ba3a76ba983391c59349da0.jpg"
+      },
+      {
+        "title": "Late Night News",
+        "start": 1796941800000,
+        "end": 1796945400000,
+        "startTime": "04:00:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f073c42d3359b82a061ecdc55841db09.jpg"
+      },
+      {
+        "title": "Prime Time",
+        "start": 1796945400000,
+        "end": 1796949000000,
+        "startTime": "05:00:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/372d4fd576640d224ea90e50f98027a7.jpg"
+      },
+      {
+        "title": "Xuror Muchana",
+        "start": 1796949000000,
+        "end": 1796952600000,
+        "startTime": "06:00:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2509ec2a978637b2861f4c59415ce528.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0644568621c0c6b94939e19eaa200c7c.jpg"
+      },
+      {
+        "title": "Pronami",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/87a5b073640833b3408c985ea1ee7db0.jpg"
+      },
+      {
+        "title": "Pratha Sangbad",
+        "start": 1796956200000,
+        "end": 1796959800000,
+        "startTime": "08:00:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f5342ac01240a58db39303cf9f621602.jpg"
+      },
+      {
+        "title": "Morning Prime",
+        "start": 1796959800000,
+        "end": 1796963400000,
+        "startTime": "09:00:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a648fa32773388a86feab516e45a2ba8.jpg"
+      },
+      {
+        "title": "Jhankar",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0338da62dbad74e71cb00b16db62939e.jpg"
+      },
+      {
+        "title": "Khobor Ek Nazar",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e4636dd37b65b48025011e8389e95c18.jpg"
+      },
+      {
+        "title": "Khabor Eakghonta",
+        "start": 1796967000000,
+        "end": 1796970600000,
+        "startTime": "11:00:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b91dccd6a8b7ee7a6faf85173e3192f7.jpg"
+      },
+      {
+        "title": "Mid Day Prime",
+        "start": 1796970600000,
+        "end": 1796974200000,
+        "startTime": "12:00:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c0e573a8f7b33153b01761cb8c9ba6a8.jpg"
+      },
+      {
+        "title": "Movie",
+        "start": 1796974200000,
+        "end": 1796979600000,
+        "startTime": "13:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c5de25a952069a98d2058f6d7ba2803c.jpg"
+      },
+      {
+        "title": "Jhankar",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0338da62dbad74e71cb00b16db62939e.jpg"
+      },
+      {
+        "title": "3 PM News",
+        "start": 1796981400000,
+        "end": 1796985000000,
+        "startTime": "15:00:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a3957653eb76ec1edb46c6265ad6fa7b.jpg"
+      },
+      {
+        "title": "Hindi Prime Time",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5a377d67b973c4d02d7b8e7d187dad8c.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0644568621c0c6b94939e19eaa200c7c.jpg"
+      },
+      {
+        "title": "News @ 5",
+        "start": 1796988600000,
+        "end": 1796992200000,
+        "startTime": "17:00:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f1163643073aadf98f33c2a62ac049e3.jpg"
+      },
+      {
+        "title": "Prime Time",
+        "start": 1796992200000,
+        "end": 1796998500000,
+        "startTime": "18:00:00",
+        "endTime": "19:45:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/372d4fd576640d224ea90e50f98027a7.jpg"
+      },
+      {
+        "title": "Bislashan",
+        "start": 1796998500000,
+        "end": 1797003000000,
+        "startTime": "19:45:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f0eaa8d483256ea85c3a3944163cc24f.jpg"
+      },
+      {
+        "title": "9 PM News",
+        "start": 1797003000000,
+        "end": 1797006600000,
+        "startTime": "21:00:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/68bf93c9fadd7bd50021935e35b9d462.jpg"
+      },
+      {
+        "title": "Hello Dispur",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e1154d74d2e8a02006b1b4a9ad83593a.jpg"
+      },
+      {
+        "title": "Khobor Dinbhor",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/685f503eb321eeae88a94bf747c9346d.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0644568621c0c6b94939e19eaa200c7c.jpg"
+      },
+      {
+        "title": "Late Night News",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f073c42d3359b82a061ecdc55841db09.jpg"
+      }
+    ]
+  },
+  "648": {
+    "name": "Star Maa Music",
+    "epg": [
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796927400000,
+        "end": 1796928720000,
+        "startTime": "00:00:00",
+        "endTime": "00:22:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Kunjumalakha",
+        "start": 1796928720000,
+        "end": 1796930280000,
+        "startTime": "00:22:00",
+        "endTime": "00:48:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f2d6f693c794a9c671fe286d65c29f5d.jpg"
+      },
+      {
+        "title": "Mukha Chithram",
+        "start": 1796930280000,
+        "end": 1796931840000,
+        "startTime": "00:48:00",
+        "endTime": "01:14:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/55e1517e73bf641c85da79145f35b97b.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796931840000,
+        "end": 1796933160000,
+        "startTime": "01:14:00",
+        "endTime": "01:36:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Super Kanmani",
+        "start": 1796933160000,
+        "end": 1796934480000,
+        "startTime": "01:36:00",
+        "endTime": "01:58:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bd5e07ccc0c93ee0b0a51b535187dfc7.jpg"
+      },
+      {
+        "title": "Ottashikharam",
+        "start": 1796934480000,
+        "end": 1796935800000,
+        "startTime": "01:58:00",
+        "endTime": "02:20:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6a24510a6fc6acc5b652c324ef9044fd.jpg"
+      },
+      {
+        "title": "Kunjumalakha",
+        "start": 1796935800000,
+        "end": 1796937120000,
+        "startTime": "02:20:00",
+        "endTime": "02:42:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f2d6f693c794a9c671fe286d65c29f5d.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796937120000,
+        "end": 1796941080000,
+        "startTime": "02:42:00",
+        "endTime": "03:48:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Mukha Chithram",
+        "start": 1796941080000,
+        "end": 1796942400000,
+        "startTime": "03:48:00",
+        "endTime": "04:10:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/55e1517e73bf641c85da79145f35b97b.jpg"
+      },
+      {
+        "title": "Super Kanmani",
+        "start": 1796942400000,
+        "end": 1796943720000,
+        "startTime": "04:10:00",
+        "endTime": "04:32:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bd5e07ccc0c93ee0b0a51b535187dfc7.jpg"
+      },
+      {
+        "title": "Ottashikharam",
+        "start": 1796943720000,
+        "end": 1796945040000,
+        "startTime": "04:32:00",
+        "endTime": "04:54:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6a24510a6fc6acc5b652c324ef9044fd.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796945040000,
+        "end": 1796949000000,
+        "startTime": "04:54:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Ruchi Vismayam",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f39d4314e343654180288ba40f10beef.jpg"
+      },
+      {
+        "title": "Non Stop Chiri",
+        "start": 1796950800000,
+        "end": 1796954400000,
+        "startTime": "06:30:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/98144c88ef0c7e6af4b230f6b9549e93.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796954400000,
+        "end": 1796959800000,
+        "startTime": "07:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Super Kanmani",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bd5e07ccc0c93ee0b0a51b535187dfc7.jpg"
+      },
+      {
+        "title": "Ottashikharam",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6a24510a6fc6acc5b652c324ef9044fd.jpg"
+      },
+      {
+        "title": "Kunjumalakha",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f2d6f693c794a9c671fe286d65c29f5d.jpg"
+      },
+      {
+        "title": "Mukha Chithram",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/55e1517e73bf641c85da79145f35b97b.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1796967000000,
+        "end": 1796972400000,
+        "startTime": "11:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Ramaleela",
+        "start": 1796972400000,
+        "end": 1796984400000,
+        "startTime": "12:30:00",
+        "endTime": "15:50:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a84acfe4c9fc625c4c754d52106e7139.jpg"
+      },
+      {
+        "title": "Kurukkan",
+        "start": 1796984400000,
+        "end": 1796994000000,
+        "startTime": "15:50:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f9d05e5deb84baf848f0f3dc8159cf97.jpg"
+      },
+      {
+        "title": "Ottashikharam",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6a24510a6fc6acc5b652c324ef9044fd.jpg"
+      },
+      {
+        "title": "Kunjumalakha",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f2d6f693c794a9c671fe286d65c29f5d.jpg"
+      },
+      {
+        "title": "Super Kanmani",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bd5e07ccc0c93ee0b0a51b535187dfc7.jpg"
+      },
+      {
+        "title": "Mukha Chithram",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/55e1517e73bf641c85da79145f35b97b.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1797001200000,
+        "end": 1797006600000,
+        "startTime": "20:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1797006600000,
+        "end": 1797012000000,
+        "startTime": "22:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      },
+      {
+        "title": "Oru Chiri Iru Chiri Bumper Chiri",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a5d5b8cd579fbd617b080b00d69c719.jpg"
+      }
+    ]
+  },
+  "652": {
+    "name": "Zee Telugu",
+    "epg": [
+      {
+        "title": "News Hotspot + Tara Sitara",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Purani Files",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Right Swipe",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Techlusive",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Mind Glich",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+      },
+      {
+        "title": "News Hotspot + Purani Files",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Hangout",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Gossip Girl",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+      },
+      {
+        "title": "News Hotspot + Fit Funda",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f94f6901060163eab418f6223babb157.jpg"
+      },
+      {
+        "title": "News Hotspot + Tara Sitara",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Open Mic",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Techlusive",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Logical Laundey",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+      },
+      {
+        "title": "News Hotspot + Mind Glich",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Nenws Hotspot + Right Swipe",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/59d545b7d0be80b4ac4887f135de667a.jpg"
+      },
+      {
+        "title": "News Hotspot + Gyan Dose",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+      },
+      {
+        "title": "News Hotspot + Gossip Girl",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+      },
+      {
+        "title": "News Hotspot + Techlusive",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Logical Laundey",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+      },
+      {
+        "title": "News Hotspot + Nasha Mukt Bharat",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+      },
+      {
+        "title": "News Hotspot + Bol Na Bro",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Gyan Dose",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+      },
+      {
+        "title": "Open Mic",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Reel Wali News",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Hangout",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Gossip Girl",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+      },
+      {
+        "title": "News Hotspot + Mind Glich",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7aad61fa2a8d5c1dd946c37c0d1de207.jpg"
+      },
+      {
+        "title": "News Hotspot + Nasha Mukt Bharat",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+      },
+      {
+        "title": "News Hotspot + Techlusive",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Campus Connect",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
+      },
+      {
+        "title": "News Hotspot + Hangout",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Open Mic",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Right Swipe",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f543a5c3b9562d032a793da0b8667939.jpg"
+      },
+      {
+        "title": "News Hotspot + Campus Connect",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/636b71eb90147fb855aa9de21c78d5c4.jpg"
+      },
+      {
+        "title": "News Hotspot + Gyan Dose",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/79bc955c64cd08b0afb84aca5b7f89f6.jpg"
+      },
+      {
+        "title": "News Hotspot + Gossipe Girl",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0a07ef11b4d9ddc141c30f9a5d9cb6e6.jpg"
+      },
+      {
+        "title": "News Hotspot + Reel Wali News",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Nasha Mukt Bharat",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3f512cfc53efb886ebf52589a41179e8.jpg"
+      },
+      {
+        "title": "News Hotspot + Purani Files",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + Logical Laundey",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fbb922a11266d3d006f1a6b7466cc0fb.jpg"
+      },
+      {
+        "title": "News Hotspot + Gossip Girl",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/23989523e3721a7772b6dd4f257fac0d.jpg"
+      },
+      {
+        "title": "News Hotspot + Reel Wali News",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "News Hotspot + 18 Plus",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      }
+    ]
+  },
+  "1148": {
+    "name": "Zee Cinemalu HD",
+    "epg": [
+      {
+        "title": "TEST8 HD",
+        "start": 1796927400000,
+        "end": 1796931000000,
+        "startTime": "00:00:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796931000000,
+        "end": 1796934600000,
+        "startTime": "01:00:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796934600000,
+        "end": 1796938200000,
+        "startTime": "02:00:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796938200000,
+        "end": 1796941800000,
+        "startTime": "03:00:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796941800000,
+        "end": 1796945400000,
+        "startTime": "04:00:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796945400000,
+        "end": 1796949000000,
+        "startTime": "05:00:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796949000000,
+        "end": 1796952600000,
+        "startTime": "06:00:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796952600000,
+        "end": 1796956200000,
+        "startTime": "07:00:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796956200000,
+        "end": 1796959800000,
+        "startTime": "08:00:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796959800000,
+        "end": 1796963400000,
+        "startTime": "09:00:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796963400000,
+        "end": 1796967000000,
+        "startTime": "10:00:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796967000000,
+        "end": 1796970600000,
+        "startTime": "11:00:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796970600000,
+        "end": 1796974200000,
+        "startTime": "12:00:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796974200000,
+        "end": 1796977800000,
+        "startTime": "13:00:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796977800000,
+        "end": 1796981400000,
+        "startTime": "14:00:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796981400000,
+        "end": 1796985000000,
+        "startTime": "15:00:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796985000000,
+        "end": 1796988600000,
+        "startTime": "16:00:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796988600000,
+        "end": 1796992200000,
+        "startTime": "17:00:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796992200000,
+        "end": 1796995800000,
+        "startTime": "18:00:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796995800000,
+        "end": 1796999400000,
+        "startTime": "19:00:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1796999400000,
+        "end": 1797003000000,
+        "startTime": "20:00:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1797003000000,
+        "end": 1797006600000,
+        "startTime": "21:00:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1797006600000,
+        "end": 1797010200000,
+        "startTime": "22:00:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      },
+      {
+        "title": "TEST8 HD",
+        "start": 1797010200000,
+        "end": 1797013799000,
+        "startTime": "23:00:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a212a7cd7af7b0dd43d985445ff1326e.jpg"
+      }
+    ]
+  },
+  "653": {
+    "name": "Zee Cinemalu",
+    "epg": [
+      {
+        "title": "Waw",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e85333f8dab0df48e04031e034d314c4.jpg"
+      },
+      {
+        "title": "Cinema Tent",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/18dbde48ec56fb37ea4d01e6daa5d027.jpg"
+      },
+      {
+        "title": "Kandiddu Kaanaddu",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4eed5680fb695bb4ba9860150487fe95.jpg"
+      },
+      {
+        "title": "Real Show",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/04de5fd2677093ad5d58b38f24ac085f.jpg"
+      },
+      {
+        "title": "Cinema Tent",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/18dbde48ec56fb37ea4d01e6daa5d027.jpg"
+      },
+      {
+        "title": "Sakhat Suddi",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/41e72bee89b9c7c92eba71cd17a1e535.jpg"
+      },
+      {
+        "title": "Ola Nota",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0ce52c1645a053de139aa0f951394174.jpg"
+      },
+      {
+        "title": "Vishesha Varadi",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7910ee2e82de74e60a7dfaeea9643272.jpg"
+      },
+      {
+        "title": "Real Show",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/04de5fd2677093ad5d58b38f24ac085f.jpg"
+      },
+      {
+        "title": "Sakhat Suddi",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/41e72bee89b9c7c92eba71cd17a1e535.jpg"
+      },
+      {
+        "title": "Waw",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e85333f8dab0df48e04031e034d314c4.jpg"
+      },
+      {
+        "title": "Cinema Tent",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/18dbde48ec56fb37ea4d01e6daa5d027.jpg"
+      },
+      {
+        "title": "Namaste Karnataka",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/23a3f7e546a9e4d30bd4bdb09463a88e.jpg"
+      },
+      {
+        "title": "En Kathe",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e3cf6a922e33ba9a1bdabc16d20bd8e4.jpg"
+      },
+      {
+        "title": "31 Jille 31 Suddi",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/808260a048e4585efd76c40895ba0bcd.jpg"
+      },
+      {
+        "title": "Kannada Nadi",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/332f55e28ebf15fb96448bfe38312e42.jpg"
+      },
+      {
+        "title": "Karnataka Suddi",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/24817a5ad6ab143b513a1896fa12b6f8.jpg"
+      },
+      {
+        "title": "Nammuralli News 18",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f98d2e0a2d85b039d1c68c1797c0c3b3.jpg"
+      },
+      {
+        "title": "Ee Kshana",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b99af07565c9f872744ef81d4f848f93.jpg"
+      },
+      {
+        "title": "Parapancha",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/170c520ab58d413519b2309a67500ba6.jpg"
+      },
+      {
+        "title": "Waw",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e85333f8dab0df48e04031e034d314c4.jpg"
+      },
+      {
+        "title": "3 Maha Suddi",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/17c2e4914d5eb764ba3ccb8b38bdc7fe.jpg"
+      },
+      {
+        "title": "Express 50",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/71a19890ae068c87a36d3172ebdf7d48.jpg"
+      },
+      {
+        "title": "Maatu Kathe",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/438a7647f23e2b51f7defbc14851fa98.jpg"
+      },
+      {
+        "title": "12 Gante Suddi",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c5741f72b639cfdd12ba031d43665730.jpg"
+      },
+      {
+        "title": "Viral Suddi",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7f23d0788f831ae07c17590bf626dce5.jpg"
+      },
+      {
+        "title": "Suddi Madhyahna",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/132fbe536ffd329dc822f2821441b0b7.jpg"
+      },
+      {
+        "title": "Matinee Show",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2b8f56334882604d80f0c890b2db3bea.jpg"
+      },
+      {
+        "title": "30 Minutes 30 News Live",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bfed2d5571809837e1cc23ed0f4d2632.jpg"
+      },
+      {
+        "title": "Real Show",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/04de5fd2677093ad5d58b38f24ac085f.jpg"
+      },
+      {
+        "title": "3 Gante Suddi",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0003c59eed4e687c3dc22a09f737be36.jpg"
+      },
+      {
+        "title": "Crime Diary",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/99e51307d2bb85d353e4764f8cb0fb09.jpg"
+      },
+      {
+        "title": "4 Gante Suddi",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0948c16ea87416334ab3e8563ea35d81.jpg"
+      },
+      {
+        "title": "Chaduranga",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bda7a103cd5fa0043a873362337b7b84.jpg"
+      },
+      {
+        "title": "Sanje Samachara",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b00f21a123d5dfcf0b212c5c703011e5.jpg"
+      },
+      {
+        "title": "Cinema Tent",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/18dbde48ec56fb37ea4d01e6daa5d027.jpg"
+      },
+      {
+        "title": "Sakhat Suddi",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/41e72bee89b9c7c92eba71cd17a1e535.jpg"
+      },
+      {
+        "title": "Kandiddu Kaanaddu",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4eed5680fb695bb4ba9860150487fe95.jpg"
+      },
+      {
+        "title": "Sanje Superfast",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f8d3446a8ee40a99ae8d3ba061e0c0b5.jpg"
+      },
+      {
+        "title": "News 18 Panchayti",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/255602eb07513f2bf0a3b08cc7377cd0.jpg"
+      },
+      {
+        "title": "Kannada Nadi Prime",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/933dac14eb962a72c60f7fdbe019bbad.jpg"
+      },
+      {
+        "title": "Vishesha Varadi",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7910ee2e82de74e60a7dfaeea9643272.jpg"
+      },
+      {
+        "title": "Super Prime at 9 PM",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3c8506b9c1f4de80ad721482422b679a.jpg"
+      },
+      {
+        "title": "Crime Diary",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/99e51307d2bb85d353e4764f8cb0fb09.jpg"
+      },
+      {
+        "title": "Namma Bengaluru",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/eb52f12840b9a3168b925ffbf0f5ede1.jpg"
+      },
+      {
+        "title": "Ola Nota",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/0ce52c1645a053de139aa0f951394174.jpg"
+      },
+      {
+        "title": "Complete News",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a7c4bfadbba57af2a1753f3afeb39e80.jpg"
+      },
+      {
+        "title": "Mane Mane Masala",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ed018f4aff79497771fcb55584965461.jpg"
+      }
+    ]
+  },
+  "1205": {
+    "name": "ETV HD",
+    "epg": [
+      {
+        "title": "ABP Ganga",
+        "start": 1796927400000,
+        "end": 1796931000000,
+        "startTime": "00:00:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796931000000,
+        "end": 1796934600000,
+        "startTime": "01:00:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796934600000,
+        "end": 1796938200000,
+        "startTime": "02:00:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796938200000,
+        "end": 1796941800000,
+        "startTime": "03:00:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796941800000,
+        "end": 1796945400000,
+        "startTime": "04:00:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796945400000,
+        "end": 1796949000000,
+        "startTime": "05:00:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796949000000,
+        "end": 1796952600000,
+        "startTime": "06:00:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796952600000,
+        "end": 1796956200000,
+        "startTime": "07:00:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796956200000,
+        "end": 1796959800000,
+        "startTime": "08:00:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796959800000,
+        "end": 1796963400000,
+        "startTime": "09:00:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796963400000,
+        "end": 1796967000000,
+        "startTime": "10:00:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796967000000,
+        "end": 1796970600000,
+        "startTime": "11:00:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796970600000,
+        "end": 1796974200000,
+        "startTime": "12:00:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796974200000,
+        "end": 1796977800000,
+        "startTime": "13:00:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796977800000,
+        "end": 1796981400000,
+        "startTime": "14:00:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796981400000,
+        "end": 1796985000000,
+        "startTime": "15:00:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796985000000,
+        "end": 1796988600000,
+        "startTime": "16:00:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796988600000,
+        "end": 1796992200000,
+        "startTime": "17:00:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796992200000,
+        "end": 1796995800000,
+        "startTime": "18:00:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796995800000,
+        "end": 1796999400000,
+        "startTime": "19:00:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1796999400000,
+        "end": 1797003000000,
+        "startTime": "20:00:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1797003000000,
+        "end": 1797006600000,
+        "startTime": "21:00:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1797006600000,
+        "end": 1797010200000,
+        "startTime": "22:00:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      },
+      {
+        "title": "ABP Ganga",
+        "start": 1797010200000,
+        "end": 1797013799000,
+        "startTime": "23:00:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13ab3b8fd1b10ed55733728c880beb5f.jpg"
+      }
+    ]
+  },
+  "650": {
+    "name": "ETV Telugu",
+    "epg": [
+      {
+        "title": "Debate",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "Gulf News",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e4eceddb2a4da2cd9be134f95f28a56d.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "Time To Talk",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c6a6f7b787dbe68d4e7656c9098fde9d.jpg"
+      },
+      {
+        "title": "News Square",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2dbd1a3d4ef747ede7f06342c0701a48.jpg"
+      },
+      {
+        "title": "Swararagam",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/cd18bb5f2df4936fdc078622f7f35451.jpg"
+      },
+      {
+        "title": "Relax With Me",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ecc82c9034131ad13278feb424e8796.jpg"
+      },
+      {
+        "title": "Debate - Sahin",
+        "start": 1796941800000,
+        "end": 1796945400000,
+        "startTime": "04:00:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8ae3737e15d5e7325e3bdd3e53bd8415.jpg"
+      },
+      {
+        "title": "Relax With Me",
+        "start": 1796945400000,
+        "end": 1796949000000,
+        "startTime": "05:00:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ecc82c9034131ad13278feb424e8796.jpg"
+      },
+      {
+        "title": "BTS",
+        "start": 1796949000000,
+        "end": 1796952600000,
+        "startTime": "06:00:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4cabfc4757e09a0c879777e5ebe4b064.jpg"
+      },
+      {
+        "title": "Capturing Kerala",
+        "start": 1796952600000,
+        "end": 1796956200000,
+        "startTime": "07:00:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3fd3ad830720847c760227a85993e59a.jpg"
+      },
+      {
+        "title": "LS Junction",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/106b1e22a6f5bb2a294a59f21568a78d.jpg"
+      },
+      {
+        "title": "Relax With Me",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ecc82c9034131ad13278feb424e8796.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Entertainment News",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/91e2d8838662e853501f253ead3b617e.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Relax With Me",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ecc82c9034131ad13278feb424e8796.jpg"
+      },
+      {
+        "title": "Time To Talk",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c6a6f7b787dbe68d4e7656c9098fde9d.jpg"
+      },
+      {
+        "title": "BTS",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4cabfc4757e09a0c879777e5ebe4b064.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Time To Talk",
+        "start": 1796972400000,
+        "end": 1796973840000,
+        "startTime": "12:30:00",
+        "endTime": "12:54:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c6a6f7b787dbe68d4e7656c9098fde9d.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796973840000,
+        "end": 1796976000000,
+        "startTime": "12:54:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Vidamatte",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5fe3ed8f30a4d661cdb0dc5d7b836532.jpg"
+      },
+      {
+        "title": "BTS",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4cabfc4757e09a0c879777e5ebe4b064.jpg"
+      },
+      {
+        "title": "Doctors Live",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8d590b1c85a63e51feafa887934c0d40.jpg"
+      },
+      {
+        "title": "BTS",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4cabfc4757e09a0c879777e5ebe4b064.jpg"
+      },
+      {
+        "title": "BTS",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4cabfc4757e09a0c879777e5ebe4b064.jpg"
+      },
+      {
+        "title": "Debate - Sahin",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8ae3737e15d5e7325e3bdd3e53bd8415.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Relax With Me",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ecc82c9034131ad13278feb424e8796.jpg"
+      },
+      {
+        "title": "Time To Talk",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c6a6f7b787dbe68d4e7656c9098fde9d.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796995800000,
+        "end": 1796999400000,
+        "startTime": "19:00:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "News",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3b27152e27d914edad8f61d92a239157.jpg"
+      },
+      {
+        "title": "D News",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fbf307a75a991835a3ffed039c6c3bc2.jpg"
+      },
+      {
+        "title": "News Square",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2dbd1a3d4ef747ede7f06342c0701a48.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1797004800000,
+        "end": 1797008400000,
+        "startTime": "21:30:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "D News",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/fbf307a75a991835a3ffed039c6c3bc2.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6fc0f52a24bbef9b4c6bc1e6d36ad9dd.jpg"
+      },
+      {
+        "title": "Gulf News",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e4eceddb2a4da2cd9be134f95f28a56d.jpg"
+      }
+    ]
+  },
+  "651": {
+    "name": "ETV Abhiruchi",
+    "epg": [
+      {
+        "title": "Raj Mega Bulletin",
+        "start": 1796927400000,
+        "end": 1796948820000,
+        "startTime": "00:00:00",
+        "endTime": "05:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c14cd566248dd52853449b764588bcdf.jpg"
+      },
+      {
+        "title": "Bhakthi Bandhara",
+        "start": 1796948820000,
+        "end": 1796950620000,
+        "startTime": "05:57:00",
+        "endTime": "06:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4b9eaf3b4a9bfe87009d68836e9429d9.jpg"
+      },
+      {
+        "title": "Fitness - Yoga",
+        "start": 1796950620000,
+        "end": 1796952420000,
+        "startTime": "06:27:00",
+        "endTime": "06:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c2c7c633caa7d309ad464b075797f8db.jpg"
+      },
+      {
+        "title": "News Bulletin",
+        "start": 1796952420000,
+        "end": 1796954220000,
+        "startTime": "06:57:00",
+        "endTime": "07:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a66d5c99a435e362e274aa94ea44f48a.jpg"
+      },
+      {
+        "title": "Raj Raith",
+        "start": 1796954220000,
+        "end": 1796956020000,
+        "startTime": "07:27:00",
+        "endTime": "07:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f6e32f008bac381a1fe976e775e3999e.jpg"
+      },
+      {
+        "title": "Big Breaking",
+        "start": 1796956020000,
+        "end": 1796957820000,
+        "startTime": "07:57:00",
+        "endTime": "08:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d46659a954960e1b0f7ad3b7245560d9.jpg"
+      },
+      {
+        "title": "Silver Screen",
+        "start": 1796957820000,
+        "end": 1796959620000,
+        "startTime": "08:27:00",
+        "endTime": "08:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b0b3eae6a29f012b4326930e5b971a89.jpg"
+      },
+      {
+        "title": "Update News",
+        "start": 1796959620000,
+        "end": 1796961420000,
+        "startTime": "08:57:00",
+        "endTime": "09:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/115e44e249ee96e8e31773f1d3be56a4.jpg"
+      },
+      {
+        "title": "Flash Back Yuva Dasara",
+        "start": 1796961420000,
+        "end": 1796963220000,
+        "startTime": "09:27:00",
+        "endTime": "09:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/500a93e0c820cd1748d53440f82e21ba.jpg"
+      },
+      {
+        "title": "News Bulletin",
+        "start": 1796963220000,
+        "end": 1796965020000,
+        "startTime": "09:57:00",
+        "endTime": "10:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a66d5c99a435e362e274aa94ea44f48a.jpg"
+      },
+      {
+        "title": "Namma Homeopathy",
+        "start": 1796965020000,
+        "end": 1796966820000,
+        "startTime": "10:27:00",
+        "endTime": "10:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aff39c21f7f968dd1b2af0988792536d.jpg"
+      },
+      {
+        "title": "News Bulletin",
+        "start": 1796966820000,
+        "end": 1796968620000,
+        "startTime": "10:57:00",
+        "endTime": "11:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a66d5c99a435e362e274aa94ea44f48a.jpg"
+      },
+      {
+        "title": "Putin Master Plan",
+        "start": 1796968620000,
+        "end": 1796970420000,
+        "startTime": "11:27:00",
+        "endTime": "11:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8d73ea524693f92ef2f3634c9657b073.jpg"
+      },
+      {
+        "title": "News Bulletin",
+        "start": 1796970420000,
+        "end": 1796972220000,
+        "startTime": "11:57:00",
+        "endTime": "12:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a66d5c99a435e362e274aa94ea44f48a.jpg"
+      },
+      {
+        "title": "Commercial",
+        "start": 1796972220000,
+        "end": 1796974020000,
+        "startTime": "12:27:00",
+        "endTime": "12:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9b336476842a586de84e842e462aed17.jpg"
+      },
+      {
+        "title": "News Bulletin Live",
+        "start": 1796974020000,
+        "end": 1796975820000,
+        "startTime": "12:57:00",
+        "endTime": "13:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/938c231a26aa1b3012c839e5d24b3800.jpg"
+      },
+      {
+        "title": "News Bulletin Live",
+        "start": 1796975820000,
+        "end": 1796979420000,
+        "startTime": "13:27:00",
+        "endTime": "14:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/938c231a26aa1b3012c839e5d24b3800.jpg"
+      },
+      {
+        "title": "Raj Raith",
+        "start": 1796979420000,
+        "end": 1796981220000,
+        "startTime": "14:27:00",
+        "endTime": "14:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f6e32f008bac381a1fe976e775e3999e.jpg"
+      },
+      {
+        "title": "Namma Homeopathy",
+        "start": 1796981220000,
+        "end": 1796983020000,
+        "startTime": "14:57:00",
+        "endTime": "15:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aff39c21f7f968dd1b2af0988792536d.jpg"
+      },
+      {
+        "title": "Show Time",
+        "start": 1796983020000,
+        "end": 1796984820000,
+        "startTime": "15:27:00",
+        "endTime": "15:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/365fca92d0f1adb843c45d0ab7891477.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796984820000,
+        "end": 1796988420000,
+        "startTime": "15:57:00",
+        "endTime": "16:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5ca1e5a312b608659dc9313f0c0195fe.jpg"
+      },
+      {
+        "title": "Special",
+        "start": 1796988420000,
+        "end": 1796992020000,
+        "startTime": "16:57:00",
+        "endTime": "17:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7df0e49544c5abc1b6ed0ecb8a6aa070.jpg"
+      },
+      {
+        "title": "News Bulletin",
+        "start": 1796992020000,
+        "end": 1796993820000,
+        "startTime": "17:57:00",
+        "endTime": "18:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a66d5c99a435e362e274aa94ea44f48a.jpg"
+      },
+      {
+        "title": "Silver Screen",
+        "start": 1796993820000,
+        "end": 1796995620000,
+        "startTime": "18:27:00",
+        "endTime": "18:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b0b3eae6a29f012b4326930e5b971a89.jpg"
+      },
+      {
+        "title": "Chaduranga",
+        "start": 1796995620000,
+        "end": 1796997420000,
+        "startTime": "18:57:00",
+        "endTime": "19:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bda7a103cd5fa0043a873362337b7b84.jpg"
+      },
+      {
+        "title": "Ambar Tare",
+        "start": 1796997420000,
+        "end": 1796999220000,
+        "startTime": "19:27:00",
+        "endTime": "19:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aabfb1c8be42b6d7faee42baafb2a17b.jpg"
+      },
+      {
+        "title": "Raj Mega Bulletin",
+        "start": 1796999220000,
+        "end": 1797001020000,
+        "startTime": "19:57:00",
+        "endTime": "20:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c14cd566248dd52853449b764588bcdf.jpg"
+      },
+      {
+        "title": "Raj Mega Bulletin",
+        "start": 1797001020000,
+        "end": 1797002820000,
+        "startTime": "20:27:00",
+        "endTime": "20:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c14cd566248dd52853449b764588bcdf.jpg"
+      },
+      {
+        "title": "Raj Focus",
+        "start": 1797002820000,
+        "end": 1797004620000,
+        "startTime": "20:57:00",
+        "endTime": "21:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/173f3892816c9cf68489f3c547b0d400.jpg"
+      },
+      {
+        "title": "Raj Rajadhani",
+        "start": 1797004620000,
+        "end": 1797006420000,
+        "startTime": "21:27:00",
+        "endTime": "21:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b4e7377836d2f4e1bf08ca40087aae8b.jpg"
+      },
+      {
+        "title": "Raj Discovery",
+        "start": 1797006420000,
+        "end": 1797008220000,
+        "startTime": "21:57:00",
+        "endTime": "22:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6ff6f0e6d6f88dae5b8dbf643f30059f.jpg"
+      },
+      {
+        "title": "News Bulletin Live",
+        "start": 1797008220000,
+        "end": 1797010020000,
+        "startTime": "22:27:00",
+        "endTime": "22:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/938c231a26aa1b3012c839e5d24b3800.jpg"
+      },
+      {
+        "title": "Raj Mega Bulletin",
+        "start": 1797010020000,
+        "end": 1797011820000,
+        "startTime": "22:57:00",
+        "endTime": "23:27:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c14cd566248dd52853449b764588bcdf.jpg"
+      },
+      {
+        "title": "Raj Mega Bulletin",
+        "start": 1797011820000,
+        "end": 1797013620000,
+        "startTime": "23:27:00",
+        "endTime": "23:57:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c14cd566248dd52853449b764588bcdf.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1797013620000,
+        "end": 1797013799000,
+        "startTime": "23:57:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5ca1e5a312b608659dc9313f0c0195fe.jpg"
+      }
+    ]
+  },
+  "654": {
+    "name": "Gemini TV",
+    "epg": [
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Punjab Prime",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8608775cba532a38eb99c4ffb5116935.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7da311b45a088a75ae00c6cbe76d2c08.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7da311b45a088a75ae00c6cbe76d2c08.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Punjab Prime",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8608775cba532a38eb99c4ffb5116935.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7da311b45a088a75ae00c6cbe76d2c08.jpg"
+      },
+      {
+        "title": "Debate",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7da311b45a088a75ae00c6cbe76d2c08.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Punjab Prime",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8608775cba532a38eb99c4ffb5116935.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Gurbani from Sri Patna Sahib",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/50617725e51ec55bc4f5fe686bf00df7.jpg"
+      },
+      {
+        "title": "Gurbani from Sri Patna Sahib",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/50617725e51ec55bc4f5fe686bf00df7.jpg"
+      },
+      {
+        "title": "Gurbani from Sri Patna Sahib",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/50617725e51ec55bc4f5fe686bf00df7.jpg"
+      },
+      {
+        "title": "Good Morning Punjab",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c3f055debe8a78491a9415fa3b8e396d.jpg"
+      },
+      {
+        "title": "Super Fast",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/482111eca24b8ef6d535192a3e511a24.jpg"
+      },
+      {
+        "title": "Punjab Morning Prime",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b1a3d8fe3dfc4dafa4d6fa441293980d.jpg"
+      },
+      {
+        "title": "Super Fast",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/482111eca24b8ef6d535192a3e511a24.jpg"
+      },
+      {
+        "title": "Punjab Big Breaking",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c46984197d8c033b487b9cf3f2d065e8.jpg"
+      },
+      {
+        "title": "Punjab Big Breaking",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c46984197d8c033b487b9cf3f2d065e8.jpg"
+      },
+      {
+        "title": "Punjab Di Gal",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/de4d6531e038917760dfef6054467d90.jpg"
+      },
+      {
+        "title": "Punjab Di Gal",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/de4d6531e038917760dfef6054467d90.jpg"
+      },
+      {
+        "title": "Punjab Big Breaking",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c46984197d8c033b487b9cf3f2d065e8.jpg"
+      },
+      {
+        "title": "Super Fast",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/482111eca24b8ef6d535192a3e511a24.jpg"
+      },
+      {
+        "title": "12 Waila 12 Khbran",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ec0589f1a5a4bc4c03b759f273ac875.jpg"
+      },
+      {
+        "title": "12 Waila 12 Khbran",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7ec0589f1a5a4bc4c03b759f273ac875.jpg"
+      },
+      {
+        "title": "Punjab Politics Punch",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8ebdbaa7411a227f5d4f81bec067cb82.jpg"
+      },
+      {
+        "title": "NRI To Pind",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/13545941183d2f7257764ad59fcaacae.jpg"
+      },
+      {
+        "title": "Dopehar Walian Khbran",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ce4237892d6b602a404fa76de4ac19a4.jpg"
+      },
+      {
+        "title": "Dopehar Walian Khbran",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ce4237892d6b602a404fa76de4ac19a4.jpg"
+      },
+      {
+        "title": "Punjab Live",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9a0a65465a6bd0308576b5d0c221f4c7.jpg"
+      },
+      {
+        "title": "Himachal News",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7272d149bf1f2fb12aaf2351c72402bf.jpg"
+      },
+      {
+        "title": "Punjab Big Breaking",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c46984197d8c033b487b9cf3f2d065e8.jpg"
+      },
+      {
+        "title": "Punjab Big Breaking",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c46984197d8c033b487b9cf3f2d065e8.jpg"
+      },
+      {
+        "title": "5 Pm 5 Big News",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4776203cd9f64e7d74caf9eca5eb0ae1.jpg"
+      },
+      {
+        "title": "Himachal News",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7272d149bf1f2fb12aaf2351c72402bf.jpg"
+      },
+      {
+        "title": "Semi Final 2027 Battle For Punjab",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Khabar Pakki Hai",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1509a7b9ffa362cbb0c47d65bafdbd26.jpg"
+      },
+      {
+        "title": "Khabar Pakki Hai",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1509a7b9ffa362cbb0c47d65bafdbd26.jpg"
+      },
+      {
+        "title": "Mudde Di Gal",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/add2e61fc3924f7693556e60ca81a82b.jpg"
+      },
+      {
+        "title": "Mudde Di Gal",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/add2e61fc3924f7693556e60ca81a82b.jpg"
+      },
+      {
+        "title": "Pna",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f3e782aa03ad5d5e3e15d62b7a46826.jpg"
+      },
+      {
+        "title": "Pna",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f3e782aa03ad5d5e3e15d62b7a46826.jpg"
+      },
+      {
+        "title": "Punjab Final Report",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a1db36ba22292726d5467e88059787b1.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      },
+      {
+        "title": "Punjab Final Report",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a1db36ba22292726d5467e88059787b1.jpg"
+      },
+      {
+        "title": "23 Zile 23 Khabar",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a9c79a805b27335df13d31e38d0e8021.jpg"
+      }
+    ]
+  },
+  "655": {
+    "name": "Gemini Movies",
+    "epg": [
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Direct District Ton",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/043830ddf91642147a3fc5cd0368cb2c.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai / Special Programme",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/611871ce907271a1ed6d0b1bd19e2955.jpg"
+      },
+      {
+        "title": "Tadak Saar",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Direct District Ton",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/043830ddf91642147a3fc5cd0368cb2c.jpg"
+      },
+      {
+        "title": "Agenda Aaj Da",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Superfast 100",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/178506a87b7f05b498e3b84a90a55bcd.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2c303e0a7c98756fe971060a047d8efb.jpg"
+      },
+      {
+        "title": "Dus Da Dum",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1be65baf178b62c4cdc6dbd92b2e35bc.jpg"
+      },
+      {
+        "title": "Superfast 100",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/178506a87b7f05b498e3b84a90a55bcd.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Haryana Prime Hindi Bulletin",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6198f345a873ab4e27bdbdb29b928e25.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Half Day Full Update",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Mudda Kadak Hai",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Superfast 100",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/178506a87b7f05b498e3b84a90a55bcd.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Haryana Prime Hindi Bulletin",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6198f345a873ab4e27bdbdb29b928e25.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh / Commercial Slot",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/00dd77e5b8e4ac19d714d1c847ffba7a.jpg"
+      },
+      {
+        "title": "Ek Anar Sau Bimar",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e942726ea729a27c60077377360a2b06.jpg"
+      },
+      {
+        "title": "Highvoltage",
+        "start": 1796992200000,
+        "end": 1796995800000,
+        "startTime": "18:00:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7d626b4732386418b68e932e6f357eba.jpg"
+      },
+      {
+        "title": "7 Aaliyan Khabran",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/82bf9518bdc136634015c34f6c2c39e4.jpg"
+      },
+      {
+        "title": "X Ray",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aea281804b3a3a079b55c63896903011.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1796999400000,
+        "end": 1797003000000,
+        "startTime": "20:00:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3f534db1ca87d1a6a90c257cddb85658.jpg"
+      },
+      {
+        "title": "Farak Tan Painda Hai",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3f534db1ca87d1a6a90c257cddb85658.jpg"
+      },
+      {
+        "title": "Khabran Punjab Toh / Top News",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c13d89cc0ff142cf1bee5ecf130dc6d4.jpg"
+      },
+      {
+        "title": "X Ray",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aea281804b3a3a079b55c63896903011.jpg"
+      },
+      {
+        "title": "Khabra Da Prime Time",
+        "start": 1797010200000,
+        "end": 1797013799000,
+        "startTime": "23:00:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c07b7c4e935fa313062cab9962c9186a.jpg"
+      }
+    ]
+  },
+  "656": {
+    "name": "Gemini Music",
+    "epg": [
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Money Central",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b9f5caebce25d88374bc291a700232d5.jpg"
+      },
+      {
+        "title": "Meri Sip Mera Sawal",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7a18bc33af52310bdaff6784e750fe39.jpg"
+      },
+      {
+        "title": "Meri Sip Mera Sawal",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7a18bc33af52310bdaff6784e750fe39.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Money Central",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b9f5caebce25d88374bc291a700232d5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "News9 Live",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2877d116eaea333eadfa5939012f0858.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Global Lens",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d026aca99691c07284ff53c9993b0ba5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "On Point With Kartikeya",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b19018304bfa91f8799ee7055a3798e5.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Meri Sip Mera Sawal",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7a18bc33af52310bdaff6784e750fe39.jpg"
+      },
+      {
+        "title": "Meri Sip Mera Sawal",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7a18bc33af52310bdaff6784e750fe39.jpg"
+      },
+      {
+        "title": "Live Bulletin",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9e033d4eb8b6d2f5ecdc688f176af7ab.jpg"
+      },
+      {
+        "title": "Money Central",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b9f5caebce25d88374bc291a700232d5.jpg"
+      }
+    ]
+  },
+  "658": {
+    "name": "TV9 Telugu",
+    "epg": [
+      {
+        "title": "Aapki Awaz",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Aapki Awaz",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Aapki Awaz",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Aapki Awaz",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "Aapki Awaz",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Aapki Awaz",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/852f05961420fd11bb49985ab7b2bc3c.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Good Morning MP-CG",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/458350ff2e70583632733118bd1c4cec.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "The Breakfast Show",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3685e69c9c4371b8aaa3ae21f34f8cd7.jpg"
+      },
+      {
+        "title": "The Breakfast Show",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3685e69c9c4371b8aaa3ae21f34f8cd7.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "MPCG Special",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9ddaa321e791658114f533487db6de2a.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "Aaj Ki Badi Khabar",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/70e0f165c462c6d6f583540982993e4e.jpg"
+      },
+      {
+        "title": "Jurm",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/17e036d1ab4c78652f7b20a92f4c74c1.jpg"
+      },
+      {
+        "title": "News @ 11 Am",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/31b535c4f433a4a14c8e67c54f6fc032.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "Din Dahade",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/28ace70ceb4bc534c15d59146ff8f075.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "MPCG News",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/acade3bb6cae1bb7c2480f35b93fbe5d.jpg"
+      },
+      {
+        "title": "Khabar Apne CG Ki",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/df4063ac3de5f2544aebf316b83b1bc8.jpg"
+      },
+      {
+        "title": "News @ 2 Pm",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f13e5279f2c6702eec9aca0e301cf720.jpg"
+      },
+      {
+        "title": "Dopehar 2.30 Baje",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6518c9fbb940c29ab86326d1767f7d53.jpg"
+      },
+      {
+        "title": "News @ 3pm",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/59a31c8af0016eb3e21979de15b0c63c.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "Breaking at 4PM",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b1807a00e7148b8cf3199b4047a3fd8c.jpg"
+      },
+      {
+        "title": "New Bulletin",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4e210ce857a82b7024948cef1dc2a6b0.jpg"
+      },
+      {
+        "title": "Khabar Pakki Hai",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1509a7b9ffa362cbb0c47d65bafdbd26.jpg"
+      },
+      {
+        "title": "Johar",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bbfe5d6806b773657aa153ba2aec5650.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "Mudda Toh Hai",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e19057ddb6c990a0c6ab35c36ae26675.jpg"
+      },
+      {
+        "title": "Khabar Apne MP Ki",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/a301e80530b52cd11e61b97efc8b11eb.jpg"
+      },
+      {
+        "title": "Hamar Bakha Hamar Raj",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/bbd3354d2cb2420c958a9ad77471bc5f.jpg"
+      },
+      {
+        "title": "Aapki Awaz MP",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/932f506a095a91327794b91eb1009033.jpg"
+      },
+      {
+        "title": "Khabar Apne CG Ki",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/df4063ac3de5f2544aebf316b83b1bc8.jpg"
+      },
+      {
+        "title": "Prime Time At 9",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ecbf0be6ceaeae8f34027d5cd6b44ca5.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "MP Dastak",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5b148839e4bdb35b49fd9235b4e71eaa.jpg"
+      },
+      {
+        "title": "Jurm",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/17e036d1ab4c78652f7b20a92f4c74c1.jpg"
+      },
+      {
+        "title": "MPCG Superfast",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5d3e9683eb6d7224a5dfd74e46f025e1.jpg"
+      },
+      {
+        "title": "Khabar Din Bhar",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/71f3c05d02b55af7b67132be442498d4.jpg"
+      }
+    ]
+  },
+  "659": {
+    "name": "NTV Telugu",
+    "epg": [
+      {
+        "title": "Vishesh",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/52ad0283794f55bb9095af572b3b65c6.jpg"
+      },
+      {
+        "title": "8 Ka Attack",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6d6ee1602386e111ec3eb5b982d51d61.jpg"
+      },
+      {
+        "title": "5 Ka Panch",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9b80423d3a4864f3c745fabb3b168e41.jpg"
+      },
+      {
+        "title": "8 Ka Attack",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/6d6ee1602386e111ec3eb5b982d51d61.jpg"
+      },
+      {
+        "title": "Good Night Rajasthan",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d08f95a7fa2e8a8147ed76f8cd7be68e.jpg"
+      },
+      {
+        "title": "Desh Humara",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7dc3595845e82cbc12c19143c7894456.jpg"
+      },
+      {
+        "title": "Good Night Rajasthan",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d08f95a7fa2e8a8147ed76f8cd7be68e.jpg"
+      },
+      {
+        "title": "Rajasthan Superfast",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/62fabea13c2f7049551d73c5cc566dbe.jpg"
+      },
+      {
+        "title": "Good Night Rajasthan",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d08f95a7fa2e8a8147ed76f8cd7be68e.jpg"
+      },
+      {
+        "title": "Desh Humara",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7dc3595845e82cbc12c19143c7894456.jpg"
+      },
+      {
+        "title": "Desh Humara",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7dc3595845e82cbc12c19143c7894456.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "5 Ka Panch",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9b80423d3a4864f3c745fabb3b168e41.jpg"
+      },
+      {
+        "title": "Vishesh",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/52ad0283794f55bb9095af572b3b65c6.jpg"
+      },
+      {
+        "title": "Good Morning Rajasthan",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f840b971973ed2baba8776aba2f6f3f3.jpg"
+      },
+      {
+        "title": "Good Morning Rajasthan",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/f840b971973ed2baba8776aba2f6f3f3.jpg"
+      },
+      {
+        "title": "Rajasthan Superfast",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/62fabea13c2f7049551d73c5cc566dbe.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Khabar Rajasthan",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e1b8e8dd05c5b04b4eeb3e8ef741dfd9.jpg"
+      },
+      {
+        "title": "SPL Report",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/3322898078d49bc0e470a0f3ae78393b.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "ZEE Helpline",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e416345613770d9598eda5b7eddad38c.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Rajasthan Superfast",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/62fabea13c2f7049551d73c5cc566dbe.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "2 Ka Dum",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d61ab33c0368b031aee88fc24253a072.jpg"
+      },
+      {
+        "title": "Gaon Ki Sarkar",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e499ff133326d7942dc0ec39136bf0b2.jpg"
+      },
+      {
+        "title": "Rajasthan Superfast",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/62fabea13c2f7049551d73c5cc566dbe.jpg"
+      },
+      {
+        "title": "Vishesh",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/52ad0283794f55bb9095af572b3b65c6.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "5 Ka Panch",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/9b80423d3a4864f3c745fabb3b168e41.jpg"
+      },
+      {
+        "title": "City 60",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/5e688fc272625db2753abf884039d2e0.jpg"
+      },
+      {
+        "title": "Aapka Sahar Aapki Khabar",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ab51f6f965cc64ff3457117df601b756.jpg"
+      },
+      {
+        "title": "Baatan Rajasthan Ri",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/716e669379d92a2669f7171bc65d69cf.jpg"
+      },
+      {
+        "title": "Aapno Rajasthan",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/2ebc5df93382872791dd4acaae3f0a7e.jpg"
+      },
+      {
+        "title": "Khabarn Gaon Ri",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e3b085cda1803dc77a7e481b048c1272.jpg"
+      },
+      {
+        "title": "Special Report",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4f8f2308822e0436ae229f66a932e108.jpg"
+      },
+      {
+        "title": "Pink City",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8446ce2735f100ee5b01523a5716a1fa.jpg"
+      },
+      {
+        "title": "Desh Humara",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7dc3595845e82cbc12c19143c7894456.jpg"
+      },
+      {
+        "title": "Humara Sahar",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/7bf67873c34d4dff2acebe0107a30068.jpg"
+      },
+      {
+        "title": "41 Jila 41 Khabar",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e9ba7d409a120b4ae05748001fbc1628.jpg"
+      },
+      {
+        "title": "Rajasthan Superfast",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/62fabea13c2f7049551d73c5cc566dbe.jpg"
+      },
+      {
+        "title": "Good Night Rajasthan",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/d08f95a7fa2e8a8147ed76f8cd7be68e.jpg"
+      },
+      {
+        "title": "41 Jila 41 Khabar",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/e9ba7d409a120b4ae05748001fbc1628.jpg"
+      }
+    ]
+  },
+  "661": {
+    "name": "TV5 News",
+    "epg": [
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796927400000,
+        "end": 1796929200000,
+        "startTime": "00:00:00",
+        "endTime": "00:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796929200000,
+        "end": 1796931000000,
+        "startTime": "00:30:00",
+        "endTime": "01:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796931000000,
+        "end": 1796932800000,
+        "startTime": "01:00:00",
+        "endTime": "01:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796932800000,
+        "end": 1796934600000,
+        "startTime": "01:30:00",
+        "endTime": "02:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796934600000,
+        "end": 1796936400000,
+        "startTime": "02:00:00",
+        "endTime": "02:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796936400000,
+        "end": 1796938200000,
+        "startTime": "02:30:00",
+        "endTime": "03:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "100 Sahar 100 Khabar",
+        "start": 1796938200000,
+        "end": 1796940000000,
+        "startTime": "03:00:00",
+        "endTime": "03:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4223207184d074ee94b81a19a29a50c9.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796940000000,
+        "end": 1796941800000,
+        "startTime": "03:30:00",
+        "endTime": "04:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1796941800000,
+        "end": 1796943600000,
+        "startTime": "04:00:00",
+        "endTime": "04:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796943600000,
+        "end": 1796945400000,
+        "startTime": "04:30:00",
+        "endTime": "05:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796945400000,
+        "end": 1796947200000,
+        "startTime": "05:00:00",
+        "endTime": "05:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796947200000,
+        "end": 1796949000000,
+        "startTime": "05:30:00",
+        "endTime": "06:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796949000000,
+        "end": 1796950800000,
+        "startTime": "06:00:00",
+        "endTime": "06:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796950800000,
+        "end": 1796952600000,
+        "startTime": "06:30:00",
+        "endTime": "07:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Good Morning Bihar Jharkhand",
+        "start": 1796952600000,
+        "end": 1796954400000,
+        "startTime": "07:00:00",
+        "endTime": "07:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8c9144976d3005579a4657e74eb32da2.jpg"
+      },
+      {
+        "title": "Good Morning Bihar Jharkhand",
+        "start": 1796954400000,
+        "end": 1796956200000,
+        "startTime": "07:30:00",
+        "endTime": "08:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/8c9144976d3005579a4657e74eb32da2.jpg"
+      },
+      {
+        "title": "100 Sahar 100 Khabar",
+        "start": 1796956200000,
+        "end": 1796958000000,
+        "startTime": "08:00:00",
+        "endTime": "08:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4223207184d074ee94b81a19a29a50c9.jpg"
+      },
+      {
+        "title": "Breaking News",
+        "start": 1796958000000,
+        "end": 1796959800000,
+        "startTime": "08:30:00",
+        "endTime": "09:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/719780c773167b63decf7a0cb2ff5cb4.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796959800000,
+        "end": 1796961600000,
+        "startTime": "09:00:00",
+        "endTime": "09:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "100 Sahar 100 Khabar",
+        "start": 1796961600000,
+        "end": 1796963400000,
+        "startTime": "09:30:00",
+        "endTime": "10:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4223207184d074ee94b81a19a29a50c9.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1796963400000,
+        "end": 1796965200000,
+        "startTime": "10:00:00",
+        "endTime": "10:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar jharkhand",
+        "start": 1796965200000,
+        "end": 1796967000000,
+        "startTime": "10:30:00",
+        "endTime": "11:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/90c566590e2b3acfd321f47fd1e35919.jpg"
+      },
+      {
+        "title": "100 Sahar 100 Khabar",
+        "start": 1796967000000,
+        "end": 1796968800000,
+        "startTime": "11:00:00",
+        "endTime": "11:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4223207184d074ee94b81a19a29a50c9.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796968800000,
+        "end": 1796970600000,
+        "startTime": "11:30:00",
+        "endTime": "12:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Desh Dophar",
+        "start": 1796970600000,
+        "end": 1796972400000,
+        "startTime": "12:00:00",
+        "endTime": "12:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/080458d54e3e3e1e5a92a11ca45dce50.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796972400000,
+        "end": 1796974200000,
+        "startTime": "12:30:00",
+        "endTime": "13:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1796974200000,
+        "end": 1796976000000,
+        "startTime": "13:00:00",
+        "endTime": "13:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar jharkhand",
+        "start": 1796976000000,
+        "end": 1796977800000,
+        "startTime": "13:30:00",
+        "endTime": "14:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/90c566590e2b3acfd321f47fd1e35919.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796977800000,
+        "end": 1796979600000,
+        "startTime": "14:00:00",
+        "endTime": "14:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1796979600000,
+        "end": 1796981400000,
+        "startTime": "14:30:00",
+        "endTime": "15:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "100 Sahar 100 Khabar",
+        "start": 1796981400000,
+        "end": 1796983200000,
+        "startTime": "15:00:00",
+        "endTime": "15:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/4223207184d074ee94b81a19a29a50c9.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796983200000,
+        "end": 1796985000000,
+        "startTime": "15:30:00",
+        "endTime": "16:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1796985000000,
+        "end": 1796986800000,
+        "startTime": "16:00:00",
+        "endTime": "16:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar jharkhand",
+        "start": 1796986800000,
+        "end": 1796988600000,
+        "startTime": "16:30:00",
+        "endTime": "17:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/90c566590e2b3acfd321f47fd1e35919.jpg"
+      },
+      {
+        "title": "Panchayat",
+        "start": 1796988600000,
+        "end": 1796990400000,
+        "startTime": "17:00:00",
+        "endTime": "17:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/aebc1763674464d3ea0283539e914a0e.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796990400000,
+        "end": 1796992200000,
+        "startTime": "17:30:00",
+        "endTime": "18:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "News @ 6",
+        "start": 1796992200000,
+        "end": 1796994000000,
+        "startTime": "18:00:00",
+        "endTime": "18:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/ee8fcf350266851efa8072883987235f.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1796994000000,
+        "end": 1796995800000,
+        "startTime": "18:30:00",
+        "endTime": "19:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1796995800000,
+        "end": 1796997600000,
+        "startTime": "19:00:00",
+        "endTime": "19:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar jharkhand",
+        "start": 1796997600000,
+        "end": 1796999400000,
+        "startTime": "19:30:00",
+        "endTime": "20:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/90c566590e2b3acfd321f47fd1e35919.jpg"
+      },
+      {
+        "title": "Baat-Bebak",
+        "start": 1796999400000,
+        "end": 1797001200000,
+        "startTime": "20:00:00",
+        "endTime": "20:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c7eb8fc45d6678c272dbb593350cb359.jpg"
+      },
+      {
+        "title": "Baat-Bebak",
+        "start": 1797001200000,
+        "end": 1797003000000,
+        "startTime": "20:30:00",
+        "endTime": "21:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c7eb8fc45d6678c272dbb593350cb359.jpg"
+      },
+      {
+        "title": "Mera Desh Mera Pradesh",
+        "start": 1797003000000,
+        "end": 1797004800000,
+        "startTime": "21:00:00",
+        "endTime": "21:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/b70896e25be480c767d68a932172272a.jpg"
+      },
+      {
+        "title": "News Special",
+        "start": 1797004800000,
+        "end": 1797006600000,
+        "startTime": "21:30:00",
+        "endTime": "22:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/81f307f931f6f8ea26d8a1c72309634b.jpg"
+      },
+      {
+        "title": "Khabar bihar",
+        "start": 1797006600000,
+        "end": 1797008400000,
+        "startTime": "22:00:00",
+        "endTime": "22:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/02a8f9407153969a17e8b55ed9776f18.jpg"
+      },
+      {
+        "title": "Khabar jharkhand",
+        "start": 1797008400000,
+        "end": 1797010200000,
+        "startTime": "22:30:00",
+        "endTime": "23:00:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/90c566590e2b3acfd321f47fd1e35919.jpg"
+      },
+      {
+        "title": "Khabar Bihar Jharkhand",
+        "start": 1797010200000,
+        "end": 1797012000000,
+        "startTime": "23:00:00",
+        "endTime": "23:30:00",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/1447ec41ce87f5e40156cce08a7abfd8.jpg"
+      },
+      {
+        "title": "Baat-Bebak",
+        "start": 1797012000000,
+        "end": 1797013799000,
+        "startTime": "23:30:00",
+        "endTime": "23:59:59",
+        "poster": "https://jiotv.catchup.cdn.jio.com/dare_images/shows/epgdata/c7eb8fc45d6678c272dbb593350cb359.jpg"
+      }
+    ]
   }
 }
